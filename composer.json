@@ -92,6 +92,9 @@
         ],
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ],
+        "deploy:optimize": [
+            "@php artisan optimize"
         ]
     },
     "extra": {
